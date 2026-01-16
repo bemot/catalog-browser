@@ -1,5 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Features
+
+- 📚 **Browse Books** - Tree view of books organized by drives and directories
+- 🔍 **Smart Search** - 1-3 word search with debounce
+- ✏️ **Edit Metadata** - Inline editing of book descriptions, keywords, and publish dates
+- 🚀 **Open Books** - Generate commands to open books with Linux applications
+- 💾 **Multi-Drive Support** - Browse books across multiple storage drives
+- 🌓 **Dark Mode** - Beautiful dark theme with automatic detection
+- 🎨 **Modern UI** - Clean interface with Tailwind CSS and Lucide icons
+
 ## Getting Started
 
 First, run the development server:
@@ -19,6 +29,12 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Documentation
+
+- [CATALOG_XML_FORMAT.md](./CATALOG_XML_FORMAT.md) - XML format specification
+- [EDITING_GUIDE.md](./EDITING_GUIDE.md) - How to edit book metadata
+- [CHANGES.md](./CHANGES.md) - Feature changelog
 
 ## Learn More
 
